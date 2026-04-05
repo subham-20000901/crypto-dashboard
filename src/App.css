@@ -1,0 +1,90 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  font-family: sans-serif;
+}
+
+.container{
+ max-width: 1000px;
+ margin: 0 auto;
+ padding: 20px;
+ color: white;
+}
+
+.topSection{
+  display: flex;
+  gap:10px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+
+}
+.inputSection {
+  flex: 1;
+}
+.inputSection input{
+   width: 100%;
+  min-width: 250px;
+  padding: 10px;
+  border: 1px solid #8E8E8E;
+  background-color: black;
+  color:white;
+  cursor: pointer;
+}
+.inputSection input::placeholder{
+  color: white;
+}
+.buttonSection{
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.buttonSection button{
+  background-color: black;
+  color: white;
+  border: 1px solid #8E8E8E;
+  padding: 10px 20px;
+   cursor: pointer;
+}
+.buttonSection button:hover {
+  background-color: white;
+  color: black;
+}
+.tableSection{
+  width: 100%;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #333;  
+}
+th {
+  color: #aaa;      
+}
+
+td img {
+  vertical-align: middle; 
+}
+@media (max-width: 768px) {
+  .topSection {
+    flex-direction: column;
+  }
+
+  .buttonSection {
+    justify-content: space-between;
+  }
+
+  .buttonSection button {
+    flex: 1;
+  }
+}
